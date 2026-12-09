@@ -40,9 +40,23 @@ requirements.txt               Pinned third-party runtime dependencies
 
 The Streamlit pages call repository functions in `database.py`. `logic.py` holds reusable validation and business rules. The database uses a local file created on first launch; candidate deletion cascades to that candidate's reminders. Tests use temporary databases and do not touch the local app database.
 
-## Screenshots
+## Application Screenshots
 
-Screenshots are not included yet. Add sanitized captures of the Overview, Candidates, Follow-ups, and Message Drafts pages here after launching with the synthetic demo data. Do not capture or publish real candidate information or local database contents.
+### Dashboard
+
+![Recruiting dashboard with candidate KPIs, hiring funnel, stage chart, and upcoming follow-ups](screenshots/dashboard.png)
+
+### Candidate Management
+
+![Candidate directory with search, stage filtering, and candidate management controls](screenshots/candidates.png)
+
+### Follow-up Management
+
+![Follow-up page showing scheduled reminders grouped by status](screenshots/followups.png)
+
+### Message Drafts
+
+![Message draft page with candidate selection, editable message, and copy-ready preview](screenshots/message-drafts.png)
 
 ## Local installation
 
