@@ -1,5 +1,9 @@
 # Recruiter Follow-Up Automation
 
+## Live Demo
+
+[Try the Live Application](https://recruiterfollowup-jkwct6gw5jdlmzqcciqrqv.streamlit.app/)
+
 A local-first recruiting workspace for organizing candidate profiles, tracking hiring progress, and remembering the next candidate touchpoint. It pairs a focused Streamlit interface with a small SQLite database and analytics for a clear view of the pipeline.
 
 ## Problem statement
